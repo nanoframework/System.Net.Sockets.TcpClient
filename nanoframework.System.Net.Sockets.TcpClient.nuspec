@@ -20,8 +20,8 @@
     <dependencies>
       <group targetFramework=".NETnanoFramework1.0">
         <dependency id="nanoFramework.CoreLibrary" version="2.0.0-preview.149" />
-        <dependency id="nanoFramework.System.IO.Streams" version="2.0.0-preview.36" />
-        <dependency id="nanoFramework.System.Net" version="2.0.0-preview.68" />
+        <dependency id="nanoFramework.System.IO.Streams" version="2.0.0-preview.37" />
+        <dependency id="nanoFramework.System.Net" version="2.0.0-preview.69" />
       </group>
     </dependencies>
   </metadata>
